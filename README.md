@@ -8,13 +8,13 @@ Focus: Programming, Development and AI Automation
 Status: Strengthening my foundation through simple projects and new concepts
 ```
 
-### 🎯 My Goal
+### My Goal
 
 My goal is to become a well-rounded developer who can build useful software and use AI and automation to solve real problems. My work as an AI annotator has shown me how much AI can improve the way we work, and I want to keep growing in that direction by turning what I learn into practical projects.
 
 ---
 
-## 🤖 AI & Automation
+##  AI & Automation
 
 I work with AI as an **AI annotator** and I'm building skills in automating repetitive tasks.
 
@@ -34,7 +34,7 @@ Tools: ChatGPT, Claude and n8n
 
 ---
 
-## 🧰 What I Use
+##  What I Use
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -45,7 +45,7 @@ Tools: ChatGPT, Claude and n8n
 
 ---
 
-## 🌐 Socials
+##  Socials
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/j.deb5/)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/johndeb011)
