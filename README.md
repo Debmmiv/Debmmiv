@@ -1,4 +1,4 @@
-# 👋 Hi, I'm John Dave Cinco
+#  Hi, I'm John Dave Cinco
 
 ```yaml
 - About Me
@@ -8,13 +8,13 @@ Focus: Programming, Development and AI Automation
 Status: Strengthening my foundation through simple projects and new concepts
 ```
 
-### 🎯 My Goal
+###  My Goal
 
 My goal is to become a well-rounded developer who can build useful software and use AI and automation to solve real problems. For now, I'm focusing on mastering the fundamentals of Java, Python, SQL and web development, and applying what I learn through small projects like GUI apps and automation scripts. My work as an AI annotator has shown me how much AI can improve the way we work, and I want to keep growing in that direction.
 
 ---
 
-## 🤖 AI & Automation
+##  AI & Automation
 
 I work with AI as an **AI annotator** and I'm building skills in automating repetitive tasks.
 
@@ -34,7 +34,7 @@ Tools: ChatGPT, Gemini, Claude, and n8n
 
 ---
 
-## 🧰 What I Use
+##  What I Use
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -45,14 +45,6 @@ Tools: ChatGPT, Gemini, Claude, and n8n
 
 ---
 
-## 🌱 Currently Learning
-
-```yaml
-- Currently Learning
-Languages: Java, Python and SQL
-Web: HTML5 and CSS3
-Automation: Python scripts, Zapier and no-code tools
-```
 
 ---
 
