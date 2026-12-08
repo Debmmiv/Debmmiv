@@ -1,23 +1,32 @@
 # 👋 Hi, I'm John Dave Cinco
 
-<!-- ✍️ Add your introduction here -->
+```yaml
+- About Me
+Name: John Dave Cinco (Debmmiv)
+Role: IT Student and AI Annotator
+Focus: Programming, Development and AI Automation
+Status: Strengthening my foundation through simple projects and new concepts
+```
 
-I'm an IT student exploring programming and development. I work on simple projects, study new concepts, and focus on strengthening my foundation as I move toward becoming a well‑rounded developer.
+### 🎯 My Goal
+
+My goal is to become a well-rounded developer who can build useful software and use AI and automation to solve real problems. For now, I'm focusing on mastering the fundamentals of Java, Python, SQL and web development, and applying what I learn through small projects like GUI apps and automation scripts. My work as an AI annotator has shown me how much AI can improve the way we work, and I want to keep growing in that direction.
 
 ---
 
-## AI & Automation
+## 🤖 AI & Automation
 
 I work with AI as an **AI annotator** and I'm building skills in automating repetitive tasks.
 
-- 🏷️ **AI Annotation**: labeling and reviewing data to help train and improve AI models
-- ⚙️ **Workflow Automation**: building simple automations to save time on repetitive work
-- 🐍 **Python Scripting**: writing scripts to process data and automate small tasks
-- 💬 **Prompt Engineering**: writing clear prompts to get better results from AI tools
+```yaml
+- AI / Automation
+Experience: AI Annotation, Data Labeling and Review
+Skills: Python Scripting, Workflow Automation and Prompt Engineering
+Tools: ChatGPT, Gemini, Claude, and n8n
+```
 
 ![Python](https://img.shields.io/badge/Python_Automation-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Zapier](https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white)
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-4A90E2?style=for-the-badge)
@@ -25,7 +34,7 @@ I work with AI as an **AI annotator** and I'm building skills in automating repe
 
 ---
 
-##  What I Use
+## 🧰 What I Use
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -36,10 +45,14 @@ I work with AI as an **AI annotator** and I'm building skills in automating repe
 
 ---
 
-##  Currently Learning
+## 🌱 Currently Learning
 
-- Building small automations with Python and no‑code tools
-- Working with AI tools to boost productivity
+```yaml
+- Currently Learning
+Languages: Java, Python and SQL
+Web: HTML5 and CSS3
+Automation: Python scripts, Zapier and no-code tools
+```
 
 ---
 
