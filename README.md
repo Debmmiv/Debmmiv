@@ -6,7 +6,7 @@ I'm an IT student exploring programming and development. I work on simple projec
 
 ---
 
-## 🤖 AI & Automation
+## AI & Automation
 
 I work with AI as an **AI annotator** and I'm building skills in automating repetitive tasks.
 
@@ -25,7 +25,7 @@ I work with AI as an **AI annotator** and I'm building skills in automating repe
 
 ---
 
-## 🧰 What I Use
+##  What I Use
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -36,10 +36,9 @@ I work with AI as an **AI annotator** and I'm building skills in automating repe
 
 ---
 
-## 🌱 Currently Learning
+##  Currently Learning
 
 - Building small automations with Python and no‑code tools
-- Strengthening my fundamentals in Java, SQL, and web development
 - Working with AI tools to boost productivity
 
 ---
